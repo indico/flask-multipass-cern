@@ -5,7 +5,7 @@ description = 'CERN-specific Flask-Multipass providers'
 readme = 'README.md'
 license = 'MIT'
 authors = [{ name = 'Indico Team', email = 'indico-team@cern.ch' }]
-requires-python = '~=3.9'
+requires-python = '~=3.11'
 dependencies = ['flask-multipass[authlib]>=0.4.3', 'urllib3>=1.26.0']
 
 [project.optional-dependencies]
