@@ -1,4 +1,4 @@
-target-version = 'py312'
+target-version = 'py311'
 line-length = 120
 output-prefer-rule-codes = true
 
