@@ -1,6 +1,6 @@
 [project]
 name = 'Flask-Multipass-CERN'
-version = '2.3'
+version = '2.4'
 description = 'CERN-specific Flask-Multipass providers'
 readme = 'README.md'
 license = 'MIT'
